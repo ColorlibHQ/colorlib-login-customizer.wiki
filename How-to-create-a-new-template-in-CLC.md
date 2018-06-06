@@ -20,3 +20,4 @@ Creating a new template in CLC is very easy.
 - the form is wrapped in a custom CSS class entitled `ml-container`, the form is wrapped in a CSS container named `ml-form-container`. Use these to enforce your CSS selectors. 
 - template previews (in the sidebar), need a screenshot of: 550px x 385px
 - for background images, try using images of at least 1080p
+- all height/width and otherwise fields that allow you to enter values should be in `px`
