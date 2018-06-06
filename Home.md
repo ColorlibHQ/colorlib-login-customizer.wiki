@@ -1,1 +1,1 @@
-Visit Colorlib.com for more templates! 
+Visit [Colorlib](Colorlib.com/wp/templates/) for more templates! 
