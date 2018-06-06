@@ -15,7 +15,7 @@ Creating a new template in CLC is very easy.
 ## Notes: 
 
 - try looking at `template-03` and `template-04` as an example: https://github.com/puikinsh/colorlib-login-customizer/blob/master/includes/lib/class-colorlib-login-customizer-customizer.php#L163-L248
-- color pickers support RGBA format
+- color pickers support RGBA/HEX format
 - setting values to `none` instead of `0` is recommended when you don't need/want that certain value to be present. 
 - the form is wrapped in a custom CSS class entitled `ml-container`, the form is wrapped in a CSS container named `ml-form-container`. Use these to enforce your CSS selectors. 
 - template previews (in the sidebar), need a screenshot of: 550px x 385px
