@@ -10,7 +10,7 @@ Creating a new template in CLC is very easy.
 - Even though some templates don't need certain array values, you should still add them. This is visible especially when switching through templates and seeing that values from one template are being passed to the other. This is happening because one of the templates is overwriting the others values. 
 - You can use custom CSS to address different things that can't be done within the plugin. 
 
-Unfortunately, the login screen in WordPress doesn't have too many filters/hooks and right now, we're fixing what we can with Custom CSS. In the future, we will fix them via JS and inlined CSS. 
+😢 Unfortunately, the login screen in WordPress doesn't have too many filters/hooks and right now, we're fixing what we can with Custom CSS. In the future, we will fix them via JS and inlined CSS. 
 
 ## Notes: 
 
