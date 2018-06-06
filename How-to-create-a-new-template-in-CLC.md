@@ -1,3 +1,8 @@
+## Keeping tabs on existing templates
+
+- Mark as fixed the templates here: https://github.com/ColorlibHQ/colorlib-login-customizer/issues/9
+- Get from here: https://colorlib.com/wp/cat/login-forms/
+
 Creating a new template in CLC is very easy. 
 
 - Open up your favourite code editor 
