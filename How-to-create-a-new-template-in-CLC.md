@@ -18,3 +18,5 @@ Creating a new template in CLC is very easy.
 - color pickers support RGBA format
 - setting values to `none` instead of `0` is recommended when you don't need/want that certain value to be present. 
 - the form is wrapped in a custom CSS class entitled `ml-container`, the form is wrapped in a CSS container named `ml-form-container`. Use these to enforce your CSS selectors. 
+- template previews (in the sidebar), need a screenshot of: 550px x 385px
+- for background images, try using images of at least 1080p
