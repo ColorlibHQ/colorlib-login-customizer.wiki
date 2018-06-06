@@ -2,7 +2,7 @@ Creating a new template in CLC is very easy.
 
 - Open up your favourite code editor 
 - Locate the following file: `colorlib-login-customizer/includes/lib/class-colorlib-login-customizer-customizer.php`
-- Inside the function `settings_fields` is where you can start adding your templates, starting with L71 (https://github.com/puikinsh/colorlib-login-customizer/blob/master/includes/lib/class-colorlib-login-customizer-customizer.php#L71)
+- Inside the function `settings_fields()` is where you can start adding your templates, starting with L71 (https://github.com/puikinsh/colorlib-login-customizer/blob/master/includes/lib/class-colorlib-login-customizer-customizer.php#L71)
 - The `default` array holds all the options that a template supports: https://github.com/puikinsh/colorlib-login-customizer/blob/master/includes/lib/class-colorlib-login-customizer-customizer.php#L72-L141
 
 ## Pay attention
