@@ -1,1 +1,1 @@
-Welcome to the colorlib-login-customizer wiki!
+Visit Colorlib.com for more templates! 
